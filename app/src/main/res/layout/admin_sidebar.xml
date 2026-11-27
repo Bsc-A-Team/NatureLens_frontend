@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F3E8"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="🌿 Naturelen"
+        android:textColor="#1F4D2E"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Panel"
+        android:textColor="#5F7461"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="MAIN"
+        android:textColor="#8A9A8C"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/sideDashboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/nav_selected_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="🏠  Dashboard"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/sideUsers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="👥  Manage Users"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/sideSpecies"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="🌿  Plants and Animals"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/sideCategories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="🗂  Categories"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="INSIGHTS"
+        android:textColor="#8A9A8C"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/sideReports"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="📊  Reports"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/sideFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="💬  Feedback"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/sideHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="🖼  Scan History"
+        android:textColor="#1F4D2E"
+        android:textSize="15sp" />
+
+    <include
+        layout="@layout/admin_sidebar_system"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
